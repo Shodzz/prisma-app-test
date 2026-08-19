@@ -9,4 +9,7 @@ export class ReviewService {
   createReview(dto: ReviewDto) {
     return 'hello';
   }
+  findAll() {
+    return this.prisma.product.findMany({ orderBy: { id: 'asc' } });
+  }
 }
