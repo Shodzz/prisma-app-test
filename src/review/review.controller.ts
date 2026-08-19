@@ -1,4 +1,6 @@
-import { Body, Controller, Post, Get } from '@nestjs/common';
+
+import { Body, Controller, Post, Get, Delete } from '@nestjs/common';
+
 
 import { ReviewService } from './review.service';
 import { ReviewDto } from './review.dto';
@@ -14,5 +16,9 @@ export class ReviewController {
   @Get()
   findAllReviews() {
     return this.reviewService.findAll();
+  @Delete()
+  }
+  async deleteReview() {
+    return await this.reviewService.deleteReview();
   }
 }

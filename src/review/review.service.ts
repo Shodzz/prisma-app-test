@@ -12,4 +12,7 @@ export class ReviewService {
   findAll() {
     return this.prisma.product.findMany({ orderBy: { id: 'asc' } });
   }
+  deleteReview() {
+    return 'deleted';
+  }
 }
