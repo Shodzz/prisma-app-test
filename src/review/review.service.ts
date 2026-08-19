@@ -1,4 +1,12 @@
 import { Injectable } from '@nestjs/common';
+import { ReviewDto } from './review.dto';
+import { PrismaService } from '../prisma/prisma.service';
 
 @Injectable()
-export class ReviewService {}
+export class ReviewService {
+  constructor(private readonly prisma: PrismaService) {}
+
+  createReview(dto: ReviewDto) {
+    return 'hello';
+  }
+}
